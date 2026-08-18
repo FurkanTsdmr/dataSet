@@ -1,1 +1,2 @@
 SELECT SUM(`turnover`) FROM `data-analytics-469406.course14.gwz_sales`
+--purchase_cost satırının görünmemesinin sebebi bizelerin bu düzenlemeyi main'den değil kendi olusutrmuşl oldugumuz branch içerisinde kalmasından dolayı
